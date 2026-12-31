@@ -29,19 +29,14 @@ Captured on Android in the Russian locale. The Wind interface follows your syste
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/home.jpg" width="230" alt="Home"><br><b>Home</b></td>
     <td align="center"><img src="assets/screenshots/now-playing.jpg" width="230" alt="Now Playing"><br><b>Now Playing</b></td>
-    <td align="center"><img src="assets/screenshots/lyrics.jpg" width="230" alt="Lyrics"><br><b>Full-screen lyrics</b></td>
+    <td align="center"><img src="assets/screenshots/fullscreen.jpg" width="230" alt="Full-screen player"><br><b>Full-screen player</b></td>
+    <td align="center"><img src="assets/screenshots/queue.jpg" width="230" alt="Queue"><br><b>Queue</b></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/search.jpg" width="230" alt="Search"><br><b>Search</b></td>
-    <td align="center"><img src="assets/screenshots/library.jpg" width="230" alt="Library"><br><b>Library</b></td>
-    <td align="center"><img src="assets/screenshots/palette.jpg" width="230" alt="Palettes"><br><b>Color palettes</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/queue.webp" width="230" alt="Queue"><br><b>Queue</b></td>
-    <td align="center"><img src="assets/screenshots/hub.webp" width="230" alt="Wind Hub"><br><b>Wind Hub</b></td>
-    <td align="center"><img src="assets/screenshots/media-art.jpg" width="230" alt="Player artwork"><br><b>Player artwork</b></td>
+    <td align="center"><img src="assets/screenshots/downloads.jpg" width="230" alt="Downloads"><br><b>Downloads</b></td>
+    <td align="center"><img src="assets/screenshots/themes.jpg" width="230" alt="Themes"><br><b>Themes</b></td>
   </tr>
 </table>
 

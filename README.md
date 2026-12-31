@@ -29,19 +29,14 @@ Wind не связан со Spotify AB и не предоставляет Spotif
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/home.jpg" width="230" alt="Главная"><br><b>Главная</b></td>
     <td align="center"><img src="assets/screenshots/now-playing.jpg" width="230" alt="Сейчас играет"><br><b>Сейчас играет</b></td>
-    <td align="center"><img src="assets/screenshots/lyrics.jpg" width="230" alt="Текст песни"><br><b>Текст песни</b></td>
+    <td align="center"><img src="assets/screenshots/fullscreen.jpg" width="230" alt="Плеер на весь экран"><br><b>Во весь экран</b></td>
+    <td align="center"><img src="assets/screenshots/queue.jpg" width="230" alt="Очередь"><br><b>Очередь</b></td>
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/search.jpg" width="230" alt="Поиск"><br><b>Поиск</b></td>
-    <td align="center"><img src="assets/screenshots/library.jpg" width="230" alt="Медиатека"><br><b>Медиатека</b></td>
-    <td align="center"><img src="assets/screenshots/palette.jpg" width="230" alt="Палитры"><br><b>Цветовые палитры</b></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/queue.webp" width="230" alt="Очередь"><br><b>Очередь</b></td>
-    <td align="center"><img src="assets/screenshots/hub.webp" width="230" alt="Wind Hub"><br><b>Wind Hub</b></td>
-    <td align="center"><img src="assets/screenshots/media-art.jpg" width="230" alt="Обложка в уведомлении"><br><b>Обложка в плеере</b></td>
+    <td align="center"><img src="assets/screenshots/downloads.jpg" width="230" alt="Скачанные треки"><br><b>Скачанные</b></td>
+    <td align="center"><img src="assets/screenshots/themes.jpg" width="230" alt="Темы"><br><b>Темы</b></td>
   </tr>
 </table>
 
