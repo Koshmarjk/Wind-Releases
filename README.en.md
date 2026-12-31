@@ -78,7 +78,7 @@ Captured on Android in the Russian locale. The Wind interface follows your syste
 |---|---|
 | **Android** | 8.0+ (minSdk 26, targetSdk 34), current Android System WebView recommended |
 | **Package** | `com.koshmarjk.koshplay` |
-| **Version** | 3.6.15 (`versionCode 375`) |
+| **Version** | 3.6.16 (`versionCode 376`) |
 | **Signing** | official Wind release key (fingerprint below) |
 | **Checksums** | `SHA256SUMS.txt` and `wind-vX.Y.Z.apk.sha256` in release assets |
 | **Updating from v2.x** | the package changed from `com.spotify.desktop.mobile` to `com.koshmarjk.koshplay`; Wind installs alongside the old app and saved settings/palettes do **not** migrate automatically |
@@ -87,7 +87,7 @@ Captured on Android in the Russian locale. The Wind interface follows your syste
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\wind-v3.6.15.apk -Algorithm SHA256
+Get-FileHash .\wind-v3.6.16.apk -Algorithm SHA256
 ```
 
 ```bash
@@ -95,7 +95,7 @@ Get-FileHash .\wind-v3.6.15.apk -Algorithm SHA256
 sha256sum -c SHA256SUMS.txt
 
 # Signature (Android SDK Build Tools)
-apksigner verify --print-certs wind-v3.6.15.apk
+apksigner verify --print-certs wind-v3.6.16.apk
 ```
 
 Wind certificate SHA-256:
