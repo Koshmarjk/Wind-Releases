@@ -78,7 +78,7 @@ Wind не связан со Spotify AB и не предоставляет Spotif
 |---|---|
 | **Android** | 8.0+ (minSdk 26, targetSdk 34), желателен актуальный Android System WebView |
 | **Пакет** | `com.koshmarjk.koshplay` |
-| **Версия** | 3.6.16 (`versionCode 376`) |
+| **Версия** | 3.6.17 (`versionCode 377`) |
 | **Подпись** | официальный release-ключ Wind (отпечаток ниже) |
 | **Контрольные суммы** | `SHA256SUMS.txt` и `wind-vX.Y.Z.apk.sha256` в ассетах выпуска |
 | **Обновление с v2.x** | пакет изменился с `com.spotify.desktop.mobile` на `com.koshmarjk.koshplay`; Wind ставится рядом со старым приложением, настройки и палитры **не** переносятся автоматически |
@@ -87,7 +87,7 @@ Wind не связан со Spotify AB и не предоставляет Spotif
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\wind-v3.6.16.apk -Algorithm SHA256
+Get-FileHash .\wind-v3.6.17.apk -Algorithm SHA256
 ```
 
 ```bash
@@ -95,7 +95,7 @@ Get-FileHash .\wind-v3.6.16.apk -Algorithm SHA256
 sha256sum -c SHA256SUMS.txt
 
 # Подпись (Android SDK Build Tools)
-apksigner verify --print-certs wind-v3.6.16.apk
+apksigner verify --print-certs wind-v3.6.17.apk
 ```
 
 SHA-256 сертификата Wind:
