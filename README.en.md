@@ -35,7 +35,7 @@ Captured on Android in the Russian locale. The Wind interface follows your syste
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/search.jpg" width="230" alt="Search"><br><b>Search</b></td>
-    <td align="center"><img src="assets/screenshots/downloads.jpg" width="230" alt="Downloads"><br><b>Downloads</b></td>
+    <td align="center"><img src="assets/screenshots/library.jpg" width="230" alt="Library"><br><b>Library</b></td>
     <td align="center"><img src="assets/screenshots/themes.jpg" width="230" alt="Themes"><br><b>Themes</b></td>
   </tr>
 </table>

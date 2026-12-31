@@ -35,7 +35,7 @@ Wind не связан со Spotify AB и не предоставляет Spotif
   </tr>
   <tr>
     <td align="center"><img src="assets/screenshots/search.jpg" width="230" alt="Поиск"><br><b>Поиск</b></td>
-    <td align="center"><img src="assets/screenshots/downloads.jpg" width="230" alt="Скачанные треки"><br><b>Скачанные</b></td>
+    <td align="center"><img src="assets/screenshots/library.jpg" width="230" alt="Медиатека"><br><b>Медиатека</b></td>
     <td align="center"><img src="assets/screenshots/themes.jpg" width="230" alt="Темы"><br><b>Темы</b></td>
   </tr>
 </table>
